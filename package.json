@@ -1,6 +1,6 @@
 {
   "name": "dsh-status-pet",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "肥鱼状态挂件：浮在桌面最上层的进度桌宠，告诉你 DSH 正在想什么、在干什么、还要多久、是不是在等你审批。",
   "license": "MIT",
   "author": "0neKbyte",
@@ -23,11 +23,11 @@
   ],
   "type": "module",
   "main": "index.js",
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "exports": {
     ".": "./index.js",
     "./client": "./lib/client.js",
-    "./icon": "./icon.svg",
+    "./icon": "./icon.png",
     "./locale/*.json": "./locale/*.json"
   },
   "files": [
@@ -37,7 +37,7 @@
     "assets",
     "locale",
     "docs",
-    "icon.svg",
+    "icon.png",
     "cordis.patch.yml",
     "README.md",
     "overlay/src",

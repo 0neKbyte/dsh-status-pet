@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.svg" width="96" alt="肥鱼状态挂件">
+  <img src="icon.png" width="112" alt="小雾 · 肥鱼状态挂件">
 </p>
 
 # 肥鱼状态挂件（dsh-status-pet）
@@ -8,7 +8,7 @@
 
 - 插件展示名：**肥鱼状态挂件**
 - 包名 / 插件 ID：`dsh-status-pet`
-- 当前版本：`v0.2.0`（Windows，DSH Desktop 0.3.0-rc.4 实测）
+- 当前版本：`v0.2.1`（Windows，DSH Desktop 0.3.0-rc.4 实测）
 
 ## 功能
 
@@ -101,6 +101,9 @@ node --test tests/core.test.mjs tests/web-routes.test.mjs
 # 重新合成提示音
 node tools/make-sounds.mjs
 
+# 由小雾母版立绘重新生成插件图标（需要 Pillow）
+python tools/make-icon.py
+
 # 重新编译桌宠（需要 .NET 8 SDK，输出到 runtime/）
 dotnet publish overlay/StatusPet.csproj -c Release -o runtime --nologo -v q
 ```
@@ -119,4 +122,5 @@ dotnet publish overlay/StatusPet.csproj -c Release -o runtime --nologo -v q
 
 - 本仓库代码与原创素材以 [MIT License](LICENSE) 开源，Copyright (c) 2026 0neKbyte。
 - 角色“小雾”的六张立绘为原创设定下由用户账号经第三方图像模型生成，并做了透明边缘清理与对齐等后期；来源、哈希与权利说明见 [docs/ASSET-PROVENANCE.md](docs/ASSET-PROVENANCE.md)，生成提示词见 [docs/ART-PROMPTS.md](docs/ART-PROMPTS.md)。AI 生成内容的版权与可保护性因司法辖区及模型服务条款而异，对外使用或再分发前请自行核对相应条款。
-- 提示音由 `tools/make-sounds.mjs` 原创合成，不含第三方采样；`icon.svg` 为原创 SVG。
+- 提示音由 `tools/make-sounds.mjs` 原创合成，不含第三方采样。
+- 插件图标 `icon.png` 由小雾母版立绘 `assets/whale-girl.png` 裁切生成（`tools/make-icon.py`）。

@@ -27,6 +27,6 @@
 ## 其他素材
 
 - `assets/sounds/approval.wav`、`done.wav`、`error.wav`、`progress.wav`、`question.wav`：由 `tools/make-sounds.mjs` 原创合成的短干音效（FM 叮、软底鼓、气泡短音），不含第三方采样，不含电吉他音色。
-- `icon.svg`：本项目原创手写 SVG（通用鲸鱼图标 + 状态点）。
+- `icon.png`：插件图标，256×256 RGBA PNG（浅雾蓝圆形底 + 小雾头像），由本插件母版立绘 `assets/whale-girl.png` 裁切 `(120,20)-(920,820)` 区域生成，可用 `tools/make-icon.py` 复现；旧版通用蓝色鲸鱼 `icon.svg` 已移除。
 - `assets/pet.ico`：由本插件新立绘 `assets/whale-girl.png` 使用 Pillow 缩小的多尺寸 Windows 图标。
 - 以上六张立绘的权利状态与说明同母版（用户原创设定下经第三方模型生成，保留来源记录）。

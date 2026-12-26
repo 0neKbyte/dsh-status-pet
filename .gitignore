@@ -1,0 +1,17 @@
+# Local runtime logs / scratch files
+runtime/debug.log
+*.log
+*.tmp
+
+# .NET build outputs (overlay/ is built into runtime/ for release)
+overlay/bin/
+overlay/obj/
+.vs/
+*.user
+
+# Internal handoff / private notes
+docs/HANDOFF-*.md
+
+# OS / editor
+.DS_Store
+Thumbs.db

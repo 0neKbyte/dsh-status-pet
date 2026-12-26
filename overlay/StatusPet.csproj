@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>StatusPet</AssemblyName>
+    <RootNamespace>StatusPet</RootNamespace>
+    <ApplicationIcon>..\assets\pet.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <Version>0.2.0</Version>
+    <LangVersion>12.0</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\assets\whale-girl.png" Link="assets\whale-girl.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\assets\whale-girl-rest.png" Condition="Exists('..\assets\whale-girl-rest.png')" Link="assets\whale-girl-rest.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\assets\whale-girl-work.png" Condition="Exists('..\assets\whale-girl-work.png')" Link="assets\whale-girl-work.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\assets\whale-girl-wait.png" Condition="Exists('..\assets\whale-girl-wait.png')" Link="assets\whale-girl-wait.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\assets\whale-girl-done.png" Condition="Exists('..\assets\whale-girl-done.png')" Link="assets\whale-girl-done.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\assets\whale-girl-error.png" Condition="Exists('..\assets\whale-girl-error.png')" Link="assets\whale-girl-error.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\assets\sounds\*.wav" Link="assets\sounds\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

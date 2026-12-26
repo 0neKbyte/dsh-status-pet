@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Feiyu status widget",
+    "description": "A transparent always-on-top desktop companion that shows whether DeepSeek Harness is thinking, running a tool, waiting for your approval or finished, and roughly how long is left. Local progress updates cost zero tokens; AI summaries are opt-in. Drag, snap, tray hiding, size, sounds and custom lines are included.",
+    "detail": "docs/DETAIL.md"
+  }
+}
